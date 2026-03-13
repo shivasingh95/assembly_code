@@ -1,0 +1,4 @@
+MOV AX ,  8676H
+MOV BX , 9097H
+CMP AX , BX 
+HLT
